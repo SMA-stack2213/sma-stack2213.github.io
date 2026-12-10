@@ -1,0 +1,261 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+a {
+  color: #fff;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  background: #000;
+  z-index: 10;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.site-header nav a {
+  margin-left: 1.25rem;
+  text-decoration: none;
+  color: #ccc;
+}
+
+.site-header nav a:hover {
+  color: #fff;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 0 3rem;
+}
+
+.hero h1 {
+  font-size: 2.75rem;
+  margin: 0 0 0.25rem;
+  line-height: 1.15;
+}
+
+.tagline {
+  font-size: 1.3rem;
+  margin: 0.25rem 0;
+  color: #ddd;
+}
+
+.subline {
+  margin: 0.25rem 0 1rem;
+  color: #999;
+}
+
+.intro {
+  max-width: 560px;
+  margin: 0 auto 1.5rem;
+  color: #ccc;
+}
+
+.hero-buttons {
+  margin-bottom: 2.5rem;
+}
+
+.button {
+  display: inline-block;
+  background: #fff;
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+  margin: 0.25rem;
+}
+
+.button-outline {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-number {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.stat-label {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.section {
+  padding: 2.5rem 0;
+  border-top: 1px solid #222;
+}
+
+.section h2 {
+  font-size: 1.9rem;
+  margin: 0 0 1rem;
+}
+
+.section h3 {
+  font-size: 1.3rem;
+  margin: 2rem 0 1rem;
+}
+
+.section p {
+  color: #ddd;
+}
+
+.skills {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skills li {
+  border: 1px solid #444;
+  border-radius: 20px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.testimonial {
+  border-left: 3px solid #fff;
+  margin: 2rem 0 0;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+}
+
+.testimonial p {
+  font-style: italic;
+  color: #fff;
+  margin: 0 0 0.5rem;
+}
+
+.testimonial cite {
+  color: #999;
+  font-style: normal;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.video-card h4 {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 1.05rem;
+}
+
+.video-card p {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+  color: #bbb;
+}
+
+.video-card .note {
+  color: #888;
+  font-style: italic;
+}
+
+.embed {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  background: #111;
+}
+
+.embed iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.placeholder-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #111;
+  border: 1px solid #222;
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.contact-links {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-links li {
+  margin: 0.5rem 0;
+}
+
+.thanks {
+  margin-top: 2rem;
+  text-align: center;
+  color: #999;
+}
+
+.site-footer {
+  border-top: 1px solid #222;
+  text-align: center;
+  padding: 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .site-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .site-header nav a {
+    margin: 0 0.6rem;
+  }
+}
