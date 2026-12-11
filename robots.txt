@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sma-stack2213.github.io/sitemap.xml
